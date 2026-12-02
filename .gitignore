@@ -1,0 +1,22 @@
+.env
+memory.db
+memory.db-shm
+memory.db-wal
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+clients/web_avatar/node_modules/
+clients/web_avatar/dist/
+clients/web_avatar/.env
+
+# 角色資產通常具有個別授權，預設不納入版本控制。
+clients/web_avatar/public/models/live2d/*
+!clients/web_avatar/public/models/live2d/.gitkeep
+clients/web_avatar/public/models/vrm/*
+!clients/web_avatar/public/models/vrm/.gitkeep
+clients/web_avatar/public/animations/*
+!clients/web_avatar/public/animations/.gitkeep
+clients/web_avatar/public/vendor/*
+!clients/web_avatar/public/vendor/.gitkeep
